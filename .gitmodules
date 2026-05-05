@@ -1,0 +1,4 @@
+[submodule "linux"]
+	path = linux
+	url = https://github.com/jkoeppeler/linux
+	branch = mrf_nf_tables
